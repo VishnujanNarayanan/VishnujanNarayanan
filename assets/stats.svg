@@ -5,26 +5,26 @@
 <text x="22" y="55" fill="#57606a" font-size="12">@VishnujanNarayanan</text>
 <text x="22" y="108" fill="#0969da" font-size="22" font-weight="700">3.4k</text>
 <text x="22" y="126" fill="#57606a" font-size="10.5">Commits (last yr)</text>
-<text x="168" y="108" fill="#0969da" font-size="22" font-weight="700">504</text>
+<text x="168" y="108" fill="#0969da" font-size="22" font-weight="700">506</text>
 <text x="168" y="126" fill="#57606a" font-size="10.5">Pull requests</text>
 <text x="314" y="108" fill="#0969da" font-size="22" font-weight="700">4k</text>
 <text x="314" y="126" fill="#57606a" font-size="10.5">Contributions</text>
 <text x="22" y="170" fill="#0969da" font-size="22" font-weight="700">19</text>
 <text x="22" y="188" fill="#57606a" font-size="10.5">Public repos</text>
-<text x="168" y="170" fill="#0969da" font-size="22" font-weight="700">2</text>
+<text x="168" y="170" fill="#0969da" font-size="22" font-weight="700">3</text>
 <text x="168" y="188" fill="#57606a" font-size="10.5">Stars earned</text>
 <text x="314" y="170" fill="#0969da" font-size="22" font-weight="700">14d</text>
 <text x="314" y="188" fill="#57606a" font-size="10.5">Longest streak</text>
 <line x1="446" y1="26" x2="446" y2="206" stroke="#d0d7de"/>
 <text x="470" y="36" fill="#24292f" font-size="13" font-weight="600">Most used languages</text>
 <text x="470" y="64" fill="#24292f" font-size="11">Jupyter Notebook</text>
-<text x="858" y="64" fill="#57606a" font-size="10" text-anchor="end">37.6%</text>
+<text x="858" y="64" fill="#57606a" font-size="10" text-anchor="end">37.5%</text>
 <rect x="470" y="69" width="388" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="470" y="69" width="145.8" height="7" rx="3.5" fill="#DA5B0B"/>
+<rect x="470" y="69" width="145.6" height="7" rx="3.5" fill="#DA5B0B"/>
 <text x="470" y="93" fill="#24292f" font-size="11">Python</text>
 <text x="858" y="93" fill="#57606a" font-size="10" text-anchor="end">35.9%</text>
 <rect x="470" y="98" width="388" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="470" y="98" width="139.2" height="7" rx="3.5" fill="#3572A5"/>
+<rect x="470" y="98" width="139.4" height="7" rx="3.5" fill="#3572A5"/>
 <text x="470" y="122" fill="#24292f" font-size="11">HTML</text>
 <text x="858" y="122" fill="#57606a" font-size="10" text-anchor="end">9.5%</text>
 <rect x="470" y="127" width="388" height="7" rx="3.5" fill="#eaeef2"/>
@@ -40,5 +40,5 @@
 <text x="470" y="209" fill="#24292f" font-size="11">CSS</text>
 <text x="858" y="209" fill="#57606a" font-size="10" text-anchor="end">2.6%</text>
 <rect x="470" y="214" width="388" height="7" rx="3.5" fill="#eaeef2"/>
-<rect x="470" y="214" width="10.2" height="7" rx="3.5" fill="#663399"/>
+<rect x="470" y="214" width="10.1" height="7" rx="3.5" fill="#663399"/>
 </svg>
