@@ -22,13 +22,6 @@
 I build the crawlers and scheduled jobs that pull data in, the tests that ensure the
 data is valid, and the APIs and apps that serve it.
 
-Most of my work starts with a source that doesn't want to hand anything over — APIs
-that throttle, portals that change format without warning, pages that only render
-what's currently on screen. Around 28 ingestion pipelines in production right now.
-
-The hard part is rarely the first run. It's the second one: whether a rerun repairs
-the gaps or quietly corrupts what was already there.
-
 Reach me at **narayanan.vishnujan@gmail.com**
 
 ---
